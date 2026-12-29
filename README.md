@@ -151,7 +151,7 @@ These are example configurations of the virtual accessories and provided for ref
             }
         }
     ],
-    "platform": "VirtualAccessoriesForHomebridge"
+    "platform": "VirtualMatterAccessoriesForHomebridge"
 }
 ```
 
@@ -181,7 +181,7 @@ These are example configurations of the virtual accessories and provided for ref
             }
         }
     ],
-    "platform": "VirtualAccessoriesForHomebridge"
+    "platform": "VirtualMatterAccessoriesForHomebridge"
 }
 ```
 
@@ -218,7 +218,7 @@ These are example configurations of the virtual accessories and provided for ref
             }
         }
     ],
-    "platform": "VirtualAccessoriesForHomebridge"
+    "platform": "VirtualMatterAccessoriesForHomebridge"
 }
 ```
 
@@ -243,7 +243,7 @@ These are example configurations of the virtual accessories and provided for ref
             }
         }
     ],
-    "platform": "VirtualAccessoriesForHomebridge"
+    "platform": "VirtualMatterAccessoriesForHomebridge"
 }
 ```
 
