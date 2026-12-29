@@ -68,23 +68,23 @@ export class Switch extends Accessory {
           this.On = cachedOn;
         // this.SensorState = this.determineSensorState();
         }
-      }
 
-      if (this.accessoryConfiguration.switch.hasResetTimer) {
-        this.log.debug(`[${this.accessoryName}] Switch has reset timer`);
+        if (this.accessoryConfiguration.switch.hasResetTimer) {
+          this.log.debug(`[${this.accessoryName}] Switch has reset timer`);
 
-        const cachedTimerStartTime = accessoryState[StorageKeys.TimerStartTime] as string;
-        const cachedTimerDuration = accessoryState[StorageKeys.TimerDuration] as number;
-        const cachedTimerIsRunning = accessoryState[StorageKeys.TimerIsRunning] as boolean;
+          const cachedTimerStartTime = accessoryState[StorageKeys.TimerStartTime] as string;
+          const cachedTimerDuration = accessoryState[StorageKeys.TimerDuration] as number;
+          const cachedTimerIsRunning = accessoryState[StorageKeys.TimerIsRunning] as boolean;
 
-        this.log.debug(`[${this.accessoryName}] Cached Timer Start Time: ${cachedTimerStartTime}`);
-        this.log.debug(`[${this.accessoryName}] Cached Timer Duration: ${cachedTimerDuration}`);
-        this.log.debug(`[${this.accessoryName}] Cached Timer Is Running: ${cachedTimerIsRunning}`);
+          this.log.debug(`[${this.accessoryName}] Cached Timer Start Time: ${cachedTimerStartTime}`);
+          this.log.debug(`[${this.accessoryName}] Cached Timer Duration: ${cachedTimerDuration}`);
+          this.log.debug(`[${this.accessoryName}] Cached Timer Is Running: ${cachedTimerIsRunning}`);
 
-        // If the timer was running, calculate elapsed time and set timer for remaining duration
-        if (cachedTimerIsRunning) {
-          this.restoreRunningTimer(cachedTimerStartTime, cachedTimerDuration);
-          this.saveState();
+          // If the timer was running, calculate elapsed time and set timer for remaining duration
+          if (cachedTimerIsRunning) {
+            this.restoreRunningTimer(cachedTimerStartTime, cachedTimerDuration);
+            this.saveState();
+          }
         }
       }
     }
