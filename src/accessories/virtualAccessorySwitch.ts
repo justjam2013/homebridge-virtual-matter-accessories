@@ -60,7 +60,7 @@ export class Switch extends Accessory {
     if (this.accessoryConfiguration.accessoryIsStateful) {
       this.log.debug(`[${this.accessoryName}] Switch is stateful`);
 
-      const accessoryState: string = this.loadAccessoryState(this.storagePath);
+      const accessoryState = this.loadAccessoryState(this.storagePath);
       const cachedOn: boolean = accessoryState[StorageKeys.On] as boolean;
 
       if (cachedOn !== undefined) {
